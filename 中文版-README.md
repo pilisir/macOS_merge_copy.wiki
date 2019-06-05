@@ -12,7 +12,7 @@ Leave away drag and drop with [option] key and say Goodbye to the "Replace".
 1. 下載本專案 zip 檔，並解壓縮。
 2. 將 __*./dist/Library/Services/*__  底下的 Merge Copy.workflow 複製到 __*$USER/Library/Services/*__ 資料夾底下.  (若看不到隱藏資料夾，請先用 **[Shift] + [Command] + [.]**  打開。)
 3. 完成！
-##### Way 2: Create services yourself.
+##### Way 2: 自己建立 Automator 服務
 1. 打開應用程式 **Automator** 。
 2. 按下 **[Command] + [N]** 建立一個新文件，類行為 *快速動作*。
 3. 選擇 __*動作 > 程式庫 > 檔案和資料夾 > 取的所選的 Finder 項目*__ ，並拖拉到右側為流程第一順位。
