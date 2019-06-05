@@ -1,6 +1,5 @@
 # macOS merge copy service
 
-Leave away drag and drop with [option] key and say Goodbye to the "Replace".
 不要再用 [option] + 滑鼠拖拉 的方式來啟用**合併**功能，不要再讓**取代**刪掉你的檔案。
 簡單的 Automator 服務，即可幫你完美**合併**資料夾及檔案，就像 Windows / Linux 的行為一樣。
 
