@@ -31,7 +31,7 @@
 
 ## 強烈建議設定熱鍵
 * 到 系統偏好設定 的 鍵盤 中，設定熱鍵來呼叫服務，可以讓整個操作變得更簡單。
-* 推薦使用 **[Control] + [Command] + [m]** 這組熱鍵， m 代表 merge(合併)，方便好記.
+* 推薦使用 **[Control] + [Command] + [M]** 這組熱鍵， M 代表 Merge(合併)，方便好記.
 * [熱鍵設定教學](https://apple.stackexchange.com/questions/43998/how-do-i-assign-a-keyboard-shortcut-to-a-service-in-os-x)
 
 ## FYI
