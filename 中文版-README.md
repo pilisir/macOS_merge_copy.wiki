@@ -9,8 +9,8 @@
 有兩個方法可以建立此服務：
 ##### 方法一: 複製然後貼上
 (如果你的 macOS 不是正體中文語系，可能會遇到此方法打包出的檔案有編碼問題，請改用**方法二**的方式建立。)
-1. 下載本專案 zip 檔，並解壓縮。
-2. 將 __*./dist/Library/Services/*__  底下的 Merge Copy.workflow 複製到 __*$USER/Library/Services/*__ 資料夾底下.  (若看不到隱藏資料夾，請先用 **[Shift] + [Command] + [.]**  打開。)
+1. 下載本專案[最新版](https://github.com/pilisir/macOS_merge_copy/releases/latest/download/macOS_merge_copy.zip)，並解壓縮。
+2. 將 Merge Copy.workflow 複製到你 mac 裡的使用者資料夾 __*$USER/Library/Services/*__ 底下。(若看不到隱藏資料夾，請先用 **[Shift] + [Command] + [.]**  打開。)
 3. 完成！
 ##### 方法二: 自己建立 Automator 服務
 1. 打開應用程式 **Automator** 。
