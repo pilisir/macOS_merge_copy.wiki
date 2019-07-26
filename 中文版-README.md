@@ -44,7 +44,7 @@ MIT License
 
 ## 鼓勵我
 * 如果你喜歡這個專案，歡迎你按下 Star。
-* 或是你可以贊助我
+* 或是你可以贊助我\
 [PayPal](https://www.paypal.me/pilisir/0.99usd)\
 [OPay(歐付寶)](https://p.opay.tw/unUun)
 
