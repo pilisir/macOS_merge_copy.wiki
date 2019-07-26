@@ -42,10 +42,12 @@
 ## 授權
 MIT License
 
+## 鼓勵我
+* 如果你喜歡這個專案，歡迎你按下 Star。
+* 或是你可以贊助我
+[PayPal](https://www.paypal.me/pilisir/0.99usd)\
+[OPay(歐付寶)](https://p.opay.tw/unUun)
+
 ## 參考
 * https://grahamrpugh.com/2017/01/07/application-to-run-shell-commands-with-admin-rights.html
 * https://stackoverflow.com/questions/39932522/applescript-how-to-get-full-path-of-the-current-finder-window-open
-
-## 贊助
-[PayPal](https://www.paypal.me/pilisir/0.99usd)\
-[OPay(歐付寶)](https://p.opay.tw/unUun)
