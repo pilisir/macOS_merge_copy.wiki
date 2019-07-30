@@ -25,7 +25,7 @@
 
 ## 開始使用
 1. 在 Finder 上選取檔案或資料夾，開啟選單，並選擇服務中的 **Merge Copy**。
-2. 在新的 Finder 視窗上指定要貼上檔案的目的資料夾，準備將檔案貼到此目錄底下。
+2. 在新的 Finder 視窗上指定要貼上檔案的目的資料夾，準備將檔案貼上到此目錄底下。
 3. 若要複製資料夾或檔案需要權限，就輸入密碼。
 4. 就這樣！
 ![context menu](https://github.com/pilisir/macOS_merge_copy/blob/master/doc/image/contextmenu.png)
